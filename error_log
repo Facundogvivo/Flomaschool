@@ -1,0 +1,16 @@
+[02-Jul-2025 22:28:52 America/Santiago] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in /home5/cfa98663/public_html/proyectos/flomaschool/asistencia_estudiantes.php:254
+Stack trace:
+#0 {main}
+  thrown in /home5/cfa98663/public_html/proyectos/flomaschool/asistencia_estudiantes.php on line 254
+[02-Jul-2025 22:28:57 America/Santiago] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in /home5/cfa98663/public_html/proyectos/flomaschool/asistencia_estudiantes.php:254
+Stack trace:
+#0 {main}
+  thrown in /home5/cfa98663/public_html/proyectos/flomaschool/asistencia_estudiantes.php on line 254
+[02-Jul-2025 22:29:06 America/Santiago] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in /home5/cfa98663/public_html/proyectos/flomaschool/conducta.php:253
+Stack trace:
+#0 {main}
+  thrown in /home5/cfa98663/public_html/proyectos/flomaschool/conducta.php on line 253
+[02-Jul-2025 22:29:08 America/Santiago] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in /home5/cfa98663/public_html/proyectos/flomaschool/conducta.php:253
+Stack trace:
+#0 {main}
+  thrown in /home5/cfa98663/public_html/proyectos/flomaschool/conducta.php on line 253
